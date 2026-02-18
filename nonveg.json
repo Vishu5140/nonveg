@@ -1,73 +1,73 @@
 {
     "nonfood":[
     {
-    "id": 1,
+    "id": 11,
     "name": "Chicken Masala",
     "price": 249,
     "path":"/chickenmasala.jpg"
   },
   {
-    "id": 2,
+    "id": 12,
     "name": "Butter Chicken",
     "price": 199,
     "path":"/butterchicken.jpg"
   },
   {
-    "id": 3,
+    "id": 13,
     "name": "Mutton Rogan Josh",
     "price": 149,
     "path":"/muttonjosh.jpg"
   },
   {
-    "id": 4,
+    "id": 14,
     "name": "Fish Curry",
     "price": 179,
    "path":"/fishcurry.jpg"
   },
    {
-    "id": 5,
+    "id": 15,
     "name": "Chicken tikka",
     "price": 159,
     "path":"/tikka.jpg"
   },
   {
-    "id":6,
+    "id":16,
     "name":"Egg Curry",
     "price":120,
     "path":"/egg.jpg"
   },
    {
-    "id":7,
+    "id":17,
     "name":"Prawn Masala",
     "price":110,
     "path":"/prawn.jpg"
   },
    {
-    "id":8,
+    "id":18,
     "name":"Chicken Korma",
     "price":130,
     "path":"/korma.jpg"
   },
  {
-    "id":9,
+    "id":19,
     "name":"Tandoori Chicken",
     "price":200,
     "path":"/tandori.jpg"
   },
    {
-    "id":10,
+    "id":20,
     "name":"Chicken Biryani",
     "price":220,
     "path":"/cbiryani.jpg"
   },
    {
-    "id":11,
+    "id":21,
     "name":"Mutton Seekh Kebab",
     "price":50,
     "path":"/Msk.jpg"
   },
    {
-    "id":12,
+    "id":22,
     "name":"Chicken 65",
     "price":60,
     "path":"/c65.jpg"
